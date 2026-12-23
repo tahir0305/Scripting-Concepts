@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Registration Successful</title>
+</head>
+<body>
+
+    <h1>Registration Successful!</h1>
+
+    <h2>Student Details</h2>
+
+    <p id="details"></p>
+
+    <script>
+        let student = JSON.parse(localStorage.getItem("student"));
+
+        if (student) {
+            document.getElementById("details").innerHTML =
+                "Name: " + student.name + "<br>" +
+                "Email: " + student.email + "<br>" +
+                "Mobile: " + student.mobile + "<br>" +
+                "Gender: " + student.gender;
+        } else {
+            document.getElementById("details").innerHTML =
+                "No registration details found.";
+        }
+    </script>
+
+</body>
+</html>

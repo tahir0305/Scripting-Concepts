@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Arithmetic Operations</title>
+
+    <script src="arithmetic.js"></script>
+</head>
+
+<body>
+
+    <h2>Arithmetic Operations</h2>
+
+    <h3>Number 1: 20</h3>
+    <h3>Number 2: 10</h3>
+
+    <button onclick="showResult('Addition', addition())">
+        Addition
+    </button>
+
+    <button onclick="showResult('Subtraction', subtraction())">
+        Subtraction
+    </button>
+
+    <button onclick="showResult('Multiplication', multiplication())">
+        Multiplication
+    </button>
+
+    <button onclick="showResult('Division', division())">
+        Division
+    </button>
+
+    <button onclick="showResult('Modulus', modulus())">
+        Modulus
+    </button>
+
+    <h3 id="result">Result will appear here</h3>
+
+    <script>
+        function showResult(operation, value) {
+            document.getElementById("result").innerHTML =
+                operation + " Result = " + value;
+        }
+    </script>
+
+</body>
+</html>
